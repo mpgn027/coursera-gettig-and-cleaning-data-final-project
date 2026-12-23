@@ -1,15 +1,10 @@
 # coursera-gettig-and-cleaning-data-final-project
 Coursera "Getting And Cleaning Data" course Final Project
-
-
-==================================================================
-Getting and Cleaning Data
-Final assessment Project
-==================================================================
 Massimiliano Pugno
-==================================================================
 
-`run_analysis.R` processes the raw files through the following steps:
+
+
+The script run_analysis.R' processes the raw files through the following steps:
 
 0) Download and Unzip the files of the input dataset into the working directory
 1) load file features.txt to obtain the names of the variables
