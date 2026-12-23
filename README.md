@@ -2,7 +2,12 @@
 Coursera "Getting And Cleaning Data" course Final Project
 Massimiliano Pugno
 
+# Files
+Codebook.md: codebook for the project
+README.md: this file
+run_analysis.R: script file for the project
 
+# run_analysis Processing flow
 
 The script run_analysis.R' processes the raw files through the following steps:
 
